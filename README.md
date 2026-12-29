@@ -96,6 +96,17 @@ I helped test Android apps, manage APK and AAB releases, and prepare screenshots
 
 I’m open to freelance work, internships, and open-source collaboration. If you have a project in mind, tell me what you’re building and who it’s for.
 
-[GitHub](https://github.com/rajdeepsinh7979) · [LinkedIn](https://www.linkedin.com/in/rajdeepsinh-jadeja-7008b6360/) · [rajdeepsinhj494@gmail.com](mailto:rajdeepsinhj494@gmail.com)
-
+<p align="center">
+  <a href="https://github.com/rajdeepsinh7979">
+    <img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub" title="GitHub"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/rajdeepsinh-jadeja-7008b6360/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn" title="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:rajdeepsinhj494@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="45" alt="Email" title="Email"/>
+  </a>
+</p>
 <p align="center"><em>Learn continuously. Build meaningfully. Share knowledge. Innovate fearlessly.</em></p>
