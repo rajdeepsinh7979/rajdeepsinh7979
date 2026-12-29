@@ -13,7 +13,7 @@
   <a href="#leadership--community">Community</a> ·
   <a href="#connect-with-me">Contact</a>
   <br /><br />
-  <img src="https://komarev.com/ghpvc/?username=rajdeepsinh7979&amp;label=Profile%20views&amp;color=0969da&amp;style=flat" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=rajdeepsinh7979&amp;label=Profile%20views&amp;color=0969da&amp;style=flat&amp;base=500" alt="Profile views" />
 </p>
 
 ## About Me
