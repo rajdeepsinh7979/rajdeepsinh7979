@@ -26,18 +26,9 @@ I’m a software developer based in **Gondal, Gujarat, India**. I’ve completed
 
 I’m pursuing an MCA, running **INFOTECHIX**, and building **Tech Terminal** with fellow developers. My current focus is computer vision and practical applications of machine learning.
 
-## Tech Stack
-<h6 align="center">
-| Area | Technologies |
-| --- | --- |
-| Languages | <img src="https://skillicons.dev/icons?i=python,java,php,js,c,cs" width="206" alt="Python, Java, PHP, JavaScript, C, C#" title="Python, Java, PHP, JavaScript, C, C#" /> |
-| Web | <img src="https://skillicons.dev/icons?i=html,css,bootstrap,laravel,dotnet,flask" width="206" alt="HTML, CSS, Bootstrap, Laravel, .NET, Flask" title="HTML, CSS, Bootstrap, Laravel, .NET, Flask" /> |
-| Data & ML | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg" width="30" alt="NumPy" title="NumPy" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg" width="30" alt="pandas" title="pandas" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/matplotlib/matplotlib-original.svg" width="30" alt="Matplotlib" title="Matplotlib" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/scikitlearn/scikitlearn-original.svg" width="30" alt="scikit-learn" title="scikit-learn" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg" width="30" alt="Jupyter" title="Jupyter" /> |
-| Mobile | <img src="https://skillicons.dev/icons?i=androidstudio,java" width="65" alt="Android Studio, Java" title="Android Studio, Java" /> |
-| Databases | <img src="https://skillicons.dev/icons?i=mysql,sqlite" width="65" alt="MySQL, SQLite" title="MySQL, SQLite" /> |
-| Tools | <img src="https://skillicons.dev/icons?i=git,github,vscode" width="100" alt="Git, GitHub, VS Code" title="Git, GitHub, VS Code" /> |
-| Games | <img src="https://skillicons.dev/icons?i=godot" width="30" alt="Godot 4" title="Godot 4" /> |
-</h6>
+## 🛠️ Tech Stack
+
+<table align="center">   <tr>     <td align="center"><strong>Languages</strong></td>     <td>       <img src="https://skillicons.dev/icons?i=python,java,php,js,c,cs" alt="Python, Java, PHP, JavaScript, C, C#" />     </td>   </tr>   <tr>     <td align="center"><strong>Web Development</strong></td>     <td>       <img src="https://skillicons.dev/icons?i=html,css,bootstrap,laravel,dotnet,flask" alt="HTML, CSS, Bootstrap, Laravel, .NET, Flask" />     </td>   </tr>   <tr>     <td align="center"><strong>Data & ML</strong></td>     <td>       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg" width="35" alt="NumPy" title="NumPy" />       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg" width="35" alt="Pandas" title="Pandas" />       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/matplotlib/matplotlib-original.svg" width="35" alt="Matplotlib" title="Matplotlib" />       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/scikitlearn/scikitlearn-original.svg" width="35" alt="Scikit-learn" title="Scikit-learn" />       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg" width="35" alt="Jupyter" title="Jupyter" />     </td>   </tr>   <tr>     <td align="center"><strong>Mobile Development</strong></td>     <td>       <img src="https://skillicons.dev/icons?i=androidstudio,java" alt="Android Studio, Java" />     </td>   </tr>   <tr>     <td align="center"><strong>Databases</strong></td>     <td>       <img src="https://skillicons.dev/icons?i=mysql,sqlite" alt="MySQL, SQLite" />     </td>   </tr>   <tr>     <td align="center"><strong>Tools & Platforms</strong></td>     <td>       <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code" />     </td>   </tr>   <tr>     <td align="center"><strong>Game Development</strong></td>     <td>       <img src="https://skillicons.dev/icons?i=godot" alt="Godot" />     </td>   </tr> </table>
 
 ## Featured Projects
 
