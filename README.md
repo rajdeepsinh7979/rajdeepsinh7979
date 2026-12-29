@@ -27,7 +27,7 @@ I’m a software developer based in **Gondal, Gujarat, India**. I’ve completed
 I’m pursuing an MCA, running **INFOTECHIX**, and building **Tech Terminal** with fellow developers. My current focus is computer vision and practical applications of machine learning.
 
 ## Tech Stack
-
+<h6 align="center">
 | Area | Technologies |
 | --- | --- |
 | Languages | <img src="https://skillicons.dev/icons?i=python,java,php,js,c,cs" width="206" alt="Python, Java, PHP, JavaScript, C, C#" title="Python, Java, PHP, JavaScript, C, C#" /> |
@@ -37,12 +37,13 @@ I’m pursuing an MCA, running **INFOTECHIX**, and building **Tech Terminal** wi
 | Databases | <img src="https://skillicons.dev/icons?i=mysql,sqlite" width="65" alt="MySQL, SQLite" title="MySQL, SQLite" /> |
 | Tools | <img src="https://skillicons.dev/icons?i=git,github,vscode" width="100" alt="Git, GitHub, VS Code" title="Git, GitHub, VS Code" /> |
 | Games | <img src="https://skillicons.dev/icons?i=godot" width="30" alt="Godot 4" title="Godot 4" /> |
+</h6>
 
 ## Featured Projects
 
 ### Completed client work
 
-- **OM Interior Studio** — A construction CRM for managing clients, quotations, and project progress. [View showcase](https://github.com/rajdeepsinh7979/INFOTECHIX-showcase)
+- **[OM Interior Studio](https://ominteriorstudio.in/crm/)** — A construction CRM for managing clients, quotations, and project progress.
 - **[Bhakti Institute](https://bhaktiinstitute.in/)** — A course and admissions site built with HTML, CSS, and JavaScript.
 
 ### Personal and academic projects
@@ -70,7 +71,7 @@ I’m pursuing an MCA, running **INFOTECHIX**, and building **Tech Terminal** wi
 
 ## Leadership & Community
 
-**[INFOTECHIX](https://github.com/rajdeepsinh7979/INFOTECHIX-showcase) · Founder**  
+**[INFOTECHIX](https://infotechix.com/) · Founder**  
 I split the venture’s work between technology education (60%) and software development (40%). We teach programming and AI/ML, and build websites, mobile apps, and custom software.
 
 **Tech Terminal · Co-Founder & Community Lead**  
