@@ -18,24 +18,25 @@
 
 ## About Me
 
-I’ve completed **3+ client projects** as a freelancer and **15+ academic and personal projects**, including a hospital management system in Python and an inventory system in C#.
+I’m a software developer based in **Gondal, Gujarat, India**. I’ve completed **3+ freelance client projects** and **15+ academic and personal projects**, including a hospital management system in Python and an inventory system in C#.
 
-I founded **INFOTECHIX** and co-founded **Tech Terminal**. My MCA coursework includes AI and databases, and I’m exploring how to use machine learning in web apps.
+- Built **7+ PHP/MySQL applications** with authentication and CRUD features, and **2+ Android apps** using Java and Android Studio.
+- Worked on database integration, deployment, and ongoing website maintenance.
+- Taught programming and computer subjects for about four months.
+
+I’m pursuing an MCA, running **INFOTECHIX**, and building **Tech Terminal** with fellow developers. My current focus is computer vision and practical applications of machine learning.
 
 ## Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cs,java,php,js,flask,laravel,dotnet,sklearn,mysql,git&amp;perline=11" width="500" alt="Python, C#, Java, PHP, JavaScript, Flask, Laravel, .NET, scikit-learn, MySQL and Git" />
-</p>
-
 | Area | Technologies |
 | --- | --- |
-| Languages | Python, C#, Java, PHP, JavaScript, C |
-| Web | HTML, CSS, Laravel, Blade, ASP.NET, Flask |
-| Data & ML | pandas, NumPy, scikit-learn, Matplotlib, Jupyter |
-| Android | Java, SQLite, WebView |
-| Databases | MySQL, SQL Server |
-| Tools | Git, GitHub, VS Code |
+| Languages | <img src="https://skillicons.dev/icons?i=python,java,php,js,c,cs" width="206" alt="Python, Java, PHP, JavaScript, C, C#" title="Python, Java, PHP, JavaScript, C, C#" /> |
+| Web | <img src="https://skillicons.dev/icons?i=html,css,bootstrap,laravel,dotnet,flask" width="206" alt="HTML, CSS, Bootstrap, Laravel, .NET, Flask" title="HTML, CSS, Bootstrap, Laravel, .NET, Flask" /> |
+| Data & ML | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg" width="30" alt="NumPy" title="NumPy" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg" width="30" alt="pandas" title="pandas" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/matplotlib/matplotlib-original.svg" width="30" alt="Matplotlib" title="Matplotlib" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/scikitlearn/scikitlearn-original.svg" width="30" alt="scikit-learn" title="scikit-learn" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg" width="30" alt="Jupyter" title="Jupyter" /> |
+| Mobile | <img src="https://skillicons.dev/icons?i=androidstudio,java" width="65" alt="Android Studio, Java" title="Android Studio, Java" /> |
+| Databases | <img src="https://skillicons.dev/icons?i=mysql,sqlite" width="65" alt="MySQL, SQLite" title="MySQL, SQLite" /> |
+| Tools | <img src="https://skillicons.dev/icons?i=git,github,vscode" width="100" alt="Git, GitHub, VS Code" title="Git, GitHub, VS Code" /> |
+| Games | <img src="https://skillicons.dev/icons?i=godot" width="30" alt="Godot 4" title="Godot 4" /> |
 
 ## Featured Projects
 
@@ -53,30 +54,38 @@ I founded **INFOTECHIX** and co-founded **Tech Terminal**. My MCA coursework inc
 | [Bus Ticket Booking](https://github.com/rajdeepsinh7979/bus-ticket-booking-system) | An ASP.NET and C# app for viewing schedules and reserving seats. |
 | [AI Search Algorithms](https://github.com/rajdeepsinh7979/MCA_AI) | Breadth-first and depth-first search in Python to solve the 8-puzzle. |
 
-### In progress
+### In development
 
-**[AI/ML Training](https://github.com/rajdeepsinh7979/AI-ML-Training)** — I’m practising data cleaning, outlier detection, and linear regression in Jupyter notebooks.
+- **Tile Crack Classification** — I’m using computer vision to classify tile images based on whether they show cracks.
+- **Sheru Bhai Simulator** — I’m building a 3D simulation game in Godot 4.
 
 [Browse all repositories →](https://github.com/rajdeepsinh7979?tab=repositories)
 
 ## Currently Exploring
 
-- **AI/ML** — computer vision and model evaluation.
-- **Generative AI** — how large language models (LLMs) process text.
-- **Full-stack development** — building APIs for web apps.
-- **Open source** — finding projects to contribute to ahead of GSoC 2027.
-- **Godot** — experimenting with game mechanics.
+- **[Applied AI and ML](https://github.com/rajdeepsinh7979/AI-ML-Training)** — data preparation, model evaluation, and deep learning fundamentals.
+- **Generative and agentic AI** — exploring local LLMs with Ollama and learning how agents use tools.
+- **Full-stack development** — connecting Python models to web applications through APIs.
+- **Open source** — looking for projects to contribute to as I prepare for Google Summer of Code 2027.
 
 ## Leadership & Community
 
-- **[INFOTECHIX](https://github.com/rajdeepsinh7979/INFOTECHIX-showcase)** · Founder · Web apps, Android games, and AI projects
-- **Tech Terminal** · Co-Founder & Community Lead
-- **GDG on Campus** · Organizer
+**[INFOTECHIX](https://github.com/rajdeepsinh7979/INFOTECHIX-showcase) · Founder**  
+I split the venture’s work between technology education (60%) and software development (40%). We teach programming and AI/ML, and build websites, mobile apps, and custom software.
+
+**Tech Terminal · Co-Founder & Community Lead**  
+I started this independent developer community with Het Rathod and Jalpit Parmar. We bring developers together through knowledge sharing, events, and hackathons. Tech Terminal was an **official community partner for DevFest Rajkot 2026**.
+
+**GDG on Campus · Organizer**  
+I help students get involved in developer activities on campus.
+
+**Marwadi University · Student Volunteer**  
+I helped test Android apps, manage APK and AAB releases, and prepare screenshots and descriptions for Google Play.
 
 ## Education
 
-- **MCA** — Master of Computer Applications
-- **BCA** — Bachelor of Computer Applications · **93.30%**
+- **MCA** · Master of Computer Applications, currently pursuing
+- **BCA** · Marwadi University, 2023–2026 · **93.30%**
 
 ## GitHub Statistics
 
@@ -96,3 +105,5 @@ I founded **INFOTECHIX** and co-founded **Tech Terminal**. My MCA coursework inc
 I’m open to freelance work, internships, and open-source collaboration. If you have a project in mind, tell me what you’re building and who it’s for.
 
 [GitHub](https://github.com/rajdeepsinh7979) · [LinkedIn](https://www.linkedin.com/in/rajdeepsinh-jadeja-7008b6360/) · [rajdeepsinhj494@gmail.com](mailto:rajdeepsinhj494@gmail.com)
+
+<p align="center"><em>Learn continuously. Build meaningfully. Share knowledge. Innovate fearlessly.</em></p>
