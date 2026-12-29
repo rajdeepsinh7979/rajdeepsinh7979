@@ -35,7 +35,9 @@ I’m pursuing an MCA, running **INFOTECHIX**, and building **Tech Terminal** wi
 ### Completed client work
 
 - **[OM Interior Studio](https://ominteriorstudio.in/crm/)** — A construction CRM for managing clients, quotations, and project progress.
-- **[Bhakti Institute](https://bhaktiinstitute.in/)** — A course and admissions site built with HTML, CSS, and JavaScript.
+- **[Bhakti Institute](https://bhaktiinstitute.in/)** — A course and admissions website built using HTML, CSS, and JavaScript.
+- **[VIP Numbers](https://bhudevsimstore.com/)** — A website/project related to browsing and exploring premium mobile numbers.
+- **[Bhoomitradeline](https://bhoomitradeline.com/)** — A web development project.
 
 ### Personal and academic projects
 
