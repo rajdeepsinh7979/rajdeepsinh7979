@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=18&amp;duration=2700&amp;pause=2500&amp;color=287CCE&amp;center=true&amp;vCenter=true&amp;width=490&amp;height=42&amp;lines=I+build+software+for+small+businesses.;I+turn+ML+notebooks+into+web+apps.;I+bring+developers+together+to+learn." alt="I build business software, turn ML notebooks into web apps, and bring developers together to learn." />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=18&amp;duration=2700&amp;pause=2500&amp;color=287CCE&amp;center=true&amp;vCenter=true&amp;width=550&amp;height=42&amp;lines=I+build+software+that+solves+real+problems.;I+explore+AI%2FML+and+build+practical+solutions.;I+turn+ideas+into+working+applications.;I+build+communities+and+share+knowledge.;Always+learning.+Always+building." alt="Software developer, AI/ML enthusiast, and community builder." />
 </p>
 
 <p align="center">
