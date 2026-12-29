@@ -1,163 +1,206 @@
-# 👋 Hi, I'm Rajdeepsinh Jadeja
+👋 Hi, I'm Rajdeepsinh Jadeja
 
-\<h3 align="center">
-&#x20; Software Developer | AI/ML Enthusiast | Freelancer | Community Builder
-\</h3>
+<h3 align="center">
+  Software Developer | AI/ML Enthusiast | Freelancer | Community Builder
+</h3>
 
-\<p align="center">
-&#x20; Building practical solutions, exploring intelligent technologies, and contributing to the developer community. 🚀
-\</p>
+<p align="center">
+  Building practical solutions, exploring intelligent technologies, and contributing to the developer community. 🚀
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com/?lines=Software+Developer;Full+Stack+Developer;AI%2FML+Enthusiast;Android+Developer;Freelancer;Community+Builder&center=true&width=550&height=45&color=6FA1EF](https://readme-typing-svg.herokuapp.com/?lines=Software+Developer;Full+Stack+Developer;AI%2FML+Enthusiast;Android+Developer;Freelancer;Community+Builder\&center=true\&width=550\&height=45\&color=6FA1EF)" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Software+Developer;Full+Stack+Developer;AI%2FML+Enthusiast;Android+Developer;Freelancer;Community+Builder&center=true&width=550&height=45&color=6FA1EF" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/rajdeepsinh7979](https://github.com/rajdeepsinh7979)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=rajdeepsinh7979&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=rajdeepsinh7979\&label=Profile%20Views\&color=0e75b6\&style=flat)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/rajdeepsinh7979">
+    <img src="https://komarev.com/ghpvc/?username=rajdeepsinh7979&label=Profile%20Views&color=0e75b6&style=flat" />
+  </a>
+</p>
 
----
+👨‍💻 About Me
 
-## 👨‍💻 About Me
+🎓 MCA Student | BCA Graduate from Marwadi University with 93.30%
 
-- 🎓 MCA Student | BCA Graduate from **Marwadi University** with **93.30%**
-- 💻 Software Developer with hands-on experience in web and application development.
-- 🚀 Completed **3+ freelance client projects** and **15+ academic/personal projects**.
-- 🤖 Exploring Artificial Intelligence, Machine Learning, Generative AI, and LLMs.
-- 🌐 Experienced in developing web applications using PHP, MySQL, JavaScript, and modern technologies.
-- 📱 Experience in Android application development and Google Play application publishing.
-- 👨‍🏫 Programming teaching experience with Python and Google Colab.
-- 🏢 Founder of **INFOTECHIX** – Technology Education & IT Solutions.
-- 🌍 Co-Founder & Community Lead at **Tech Terminal**.
-- 👥 GDG on Campus Organizer.
-- 🌱 Currently exploring AI/ML, Full Stack Development, and Open Source.
-- 🤝 Interested in collaborating on innovative software, AI/ML, and open-source projects.
+💻 Software Developer with hands-on experience in web and application development.
 
----
+🚀 Completed 3+ freelance client projects and 15+ academic/personal projects.
 
-## 🛠️ Tech Stack & Technologies
+🤖 Exploring Artificial Intelligence, Machine Learning, Generative AI, and LLMs.
 
-### 💻 Programming Languages
+🌐 Experienced in developing web applications using PHP, MySQL, JavaScript, and modern technologies.
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=c,cs,python,java,php,javascript](https://skillicons.dev/icons?i=c,cs,python,java,php,javascript)" /> \</p>
+📱 Experience in Android application development and Google Play application publishing.
 
-### 🌐 Web Development
+👨‍🏫 Programming teaching experience with Python and Google Colab.
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,laravel,dotnet,react,nodejs](https://skillicons.dev/icons?i=html,css,bootstrap,laravel,dotnet,react,nodejs)" /> \</p>
+🏢 Founder of INFOTECHIX – Technology Education & IT Solutions.
 
-### 🤖 AI & Machine Learning
+🌍 Co-Founder & Community Lead at Tech Terminal.
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,tensorflow,pytorch](https://skillicons.dev/icons?i=python,tensorflow,pytorch)" /> \</p>
+👥 GDG on Campus Organizer.
 
-### 📱 Mobile Development
+🌱 Currently exploring AI/ML, Full Stack Development, and Open Source.
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=android,java](https://skillicons.dev/icons?i=android,java)" /> \</p>
+🤝 Interested in collaborating on innovative software, AI/ML, and open-source projects.
 
-### 🗄️ Databases
+🛠️ Tech Stack & Technologies
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" /> \</p>
+💻 Programming Languages
 
-### ⚙️ Tools & Platforms
+<p align="center">   <img src="https://skillicons.dev/icons?i=c,cs,python,java,php,javascript" /> </p>
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,visualstudio,androidstudio,linux](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,androidstudio,linux)" /> \</p>
+🌐 Web Development
 
----
+<p align="center">   <img src="https://skillicons.dev/icons?i=html,css,bootstrap,laravel,dotnet,react,nodejs" /> </p>
 
-## 🚀 Featured Projects
+🤖 AI & Machine Learning
+
+<p align="center">   <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" /> </p>
+
+📱 Mobile Development
+
+<p align="center">   <img src="https://skillicons.dev/icons?i=android,java" /> </p>
+
+🗄️ Databases
+
+<p align="center">   <img src="https://skillicons.dev/icons?i=mysql" /> </p>
+
+⚙️ Tools & Platforms
+
+<p align="center">   <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,androidstudio,linux" /> </p>
+
+🚀 Featured Projects
 
 Here are some areas I've explored through academic, personal, and freelance development.
 
-| Project                       | Description                                                         | Technologies           |
-| ----------------------------- | ------------------------------------------------------------------- | ---------------------- |
-| Hospital Management System    | Hospital operations management application                          | Python                 |
-| Inventory Management System   | Inventory and stock management                                      | C#                     |
-| Car Parking Management System | Parking management solution                                         | Programming & Database |
-| Investment Management System  | Investment tracking application                                     | Programming & Database |
-| Android Applications          | Mobile application development                                      | Java, Android Studio   |
-| Web Applications              | Dynamic web applications with authentication and CRUD functionality | PHP, MySQL, JavaScript |
+Project
 
-### 🔬 Currently Exploring
+Description
 
-- 🧱 **Tile Crack Classification:** Computer vision and machine learning for image classification.
-- 🤖 **Generative AI & LLMs:** Exploring local LLMs and AI-powered applications.
-- 🎮 **Game Development:** Exploring 3D game development with Godot Engine.
+Technologies
 
----
+Hospital Management System
 
-## 🏢 Leadership & Community
+Hospital operations management application
 
-### INFOTECHIX
+Python
 
-**Founder**
+Inventory Management System
+
+Inventory and stock management
+
+C#
+
+Car Parking Management System
+
+Parking management solution
+
+Programming & Database
+
+Investment Management System
+
+Investment tracking application
+
+Programming & Database
+
+Android Applications
+
+Mobile application development
+
+Java, Android Studio
+
+Web Applications
+
+Dynamic web applications with authentication and CRUD functionality
+
+PHP, MySQL, JavaScript
+
+🔬 Currently Exploring
+
+🧱 Tile Crack Classification: Computer vision and machine learning for image classification.
+
+🤖 Generative AI & LLMs: Exploring local LLMs and AI-powered applications.
+
+🎮 Game Development: Exploring 3D game development with Godot Engine.
+
+🏢 Leadership & Community
+
+INFOTECHIX
+
+Founder
 
 Building a technology venture focused on:
 
-- Technology Education & Training.
-- Web, App & Software Development.
-- AI/ML-based Solutions.
-- Practical Technology Learning.
+Technology Education & Training.
 
-### Tech Terminal
+Web, App & Software Development.
 
-**Co-Founder & Community Lead**
+AI/ML-based Solutions.
+
+Practical Technology Learning.
+
+Tech Terminal
+
+Co-Founder & Community Lead
 
 Building a collaborative developer community focused on:
 
-- Knowledge sharing and technical collaboration.
-- Developer engagement and networking.
-- Technical events and hackathons.
-- Open learning and innovation.
+Knowledge sharing and technical collaboration.
 
-### GDG on Campus
+Developer engagement and networking.
 
-**Organizer**
+Technical events and hackathons.
+
+Open learning and innovation.
+
+GDG on Campus
+
+Organizer
 
 Contributing to the developer ecosystem through student engagement, technical activities, and Google developer technologies.
 
----
+🎓 Education & Certifications
 
-## 🎓 Education & Certifications
+Master of Computer Applications (MCA) – Pursuing
 
-- **Master of Computer Applications (MCA)** – Pursuing
-- **Bachelor of Computer Applications (BCA)** – Marwadi University (2023–2026)
-- **BCA Academic Achievement:** 93.30%
-- **Applied ML & AI:** 1934-hour training program
-- **CII Certified | NCVET Recognised**
-- **IIT Madras – Dreams Unlocked:** 30 hours, 1 academic point
+Bachelor of Computer Applications (BCA) – Marwadi University (2023–2026)
 
----
+BCA Academic Achievement: 93.30%
 
-## 📊 GitHub Statistics
+Applied ML & AI: 1934-hour training program
 
-\<p align="center">
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=rajdeepsinh7979&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=rajdeepsinh7979\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rajdeepsinh7979&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=rajdeepsinh7979\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+CII Certified | NCVET Recognised
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=rajdeepsinh7979&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=rajdeepsinh7979\&theme=tokyonight\&hide_border=true)" />
-\</p>
+IIT Madras – Dreams Unlocked: 30 hours, 1 academic point
 
----
+📊 GitHub Statistics
 
-## 🤝 Let's Connect & Collaborate
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rajdeepsinh7979&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajdeepsinh7979&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/rajdeepsinh-jadeja-7008b6360/](https://www.linkedin.com/in/rajdeepsinh-jadeja-7008b6360/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/rajdeepsinh7979](https://github.com/rajdeepsinh7979)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:rajdeepsinhj494\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rajdeepsinh7979&theme=tokyonight&hide_border=true" />
+</p>
 
-\<p align="center">
-&#x20; 💡 Always learning. Always building. Always exploring what's next.
-\</p>
+🤝 Let's Connect & Collaborate
 
-\<h3 align="center">Thanks for visiting my profile! ⭐\</h3>
+<p align="center">
+  <a href="https://www.linkedin.com/in/rajdeepsinh-jadeja-7008b6360/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/rajdeepsinh7979">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:rajdeepsinhj494@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  💡 Always learning. Always building. Always exploring what's next.
+</p>
+
+<h3 align="center">Thanks for visiting my profile! ⭐</h3>
